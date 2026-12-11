@@ -1,0 +1,6 @@
+MONGO DB credentials
+
+username: adithyac76_db_user
+password: ETVKxpxDkkoChMBz
+
+Connection string: mongodb+srv://adithyac76_db_user:ETVKxpxDkkoChMBz@cluster0.kfen5ue.mongodb.net/
